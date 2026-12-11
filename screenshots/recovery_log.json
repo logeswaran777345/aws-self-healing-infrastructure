@@ -2,3 +2,7 @@
 {"time": "2026-12-11 20:22:15", "status": "FAILED", "message": "Simulated server failure detected"}
 {"time": "2026-12-11 20:22:18", "status": "RECOVERING", "message": "Recovery process started"}
 {"time": "2026-12-11 20:22:21", "status": "RECOVERED", "message": "Simulated recovery completed"}
+{"time": "2026-12-11 21:27:34", "status": "HEALTHY", "message": "Server is running normally"}
+{"time": "2026-12-11 21:27:37", "status": "FAILED", "message": "Simulated server failure detected"}
+{"time": "2026-12-11 21:27:40", "status": "RECOVERING", "message": "Recovery process started"}
+{"time": "2026-12-11 21:27:43", "status": "RECOVERED", "message": "Simulated recovery completed"}
