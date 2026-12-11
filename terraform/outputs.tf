@@ -1,4 +1,4 @@
-cd .\aws-self-healing\terraformoutput "load_balancer_url" {
+output "load_balancer_url" {
   description = "HTTP URL for the demo application."
   value       = "http://${aws_lb.app.dns_name}"
 }
